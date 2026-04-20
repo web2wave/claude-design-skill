@@ -1,0 +1,21 @@
+{
+  "name": "web2wave-quiz",
+  "version": "0.1.0",
+  "description": "Build and import web2wave quizzes/paywalls — block catalog, theme variables, JS recipes, validator, and REST/MCP importer.",
+  "author": {
+    "name": "web2wave",
+    "url": "https://web2wave.com"
+  },
+  "homepage": "https://docs.web2wave.com",
+  "repository": "https://github.com/web2wave/claude-design-skill",
+  "license": "MIT",
+  "keywords": [
+    "web2wave",
+    "quiz",
+    "paywall",
+    "funnel",
+    "web-to-app",
+    "claude-skill"
+  ],
+  "skills": ["./"]
+}

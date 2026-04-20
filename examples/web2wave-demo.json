@@ -1,0 +1,276 @@
+[
+    {
+        "id": "welcome",
+        "content": [
+            {
+                "type": "title",
+                "content": "<span>Explore </span><br>\nWeb Funnels<br><span>\n with our demo",
+                "css_variables": {
+                    "--type-title-text-color": "#9CB3F2",
+                    "--type-title-highlight-span-color": "#fff",
+                    "--type-title-font-size": "30px",
+                    "--type-title-line-height": "120%",
+                    "--type-title-margin": ""
+                }
+            },
+            {
+                "type": "image",
+                "src": "https://p.web2wave-files.com/projects/prod/templates/main-web2wave/img1.png",
+                "css_variables": {
+                    "--type-image-max-width": "100%",
+                    "--type-image-width": "293px",
+                    "--type-image-height": "217px",
+                    "--type-image-margin-top": "80px"
+                }
+            },
+            {
+                "type": "button",
+                "content": "Learn More",
+                "css_variables": {
+                    "--type-button-font-weight": "600",
+                    "--type-button-background-color": "#DFE7FF",
+                    "--type-button-disabled-background": "#DFE7FF",
+                    "--type-button-text-color": "#1A2030",
+                    "--type-button-disabled-text-color": "#1A2030",
+                    "--type-button-font-size": "22px",
+                    "--type-button-line-height": "100%",
+                    "--type-button-position": "fixed"
+                },
+                "answers_alignment": "bottom"
+            }
+        ],
+        "top_bar": "",
+        "progress_bar_back": "hide",
+        "background_image": "",
+        "background_size": "cover",
+        "background_repeat": "no-repeat",
+        "background_position": "center",
+        "top_bar_top_app": "hide",
+        "top_bar_rating": "hide",
+        "background_color": " linear-gradient(to top, #0B2A7D, #0B2876, #1B2747)"
+    },
+    {
+        "id": "experience",
+        "content": [
+            {
+                "type": "title",
+                "content": "Do you have an experience with web funnels?"
+            },
+            {
+                "type": "options",
+                "columns": "1",
+                "options": [
+                    { "image": "", "content": "🚀\nYes", "onclick": "", "value": "" },
+                    { "image": "", "content": "❌\n No", "onclick": "", "value": "" }
+                ],
+                "css_variables": {
+                    "--type-options-descr-background": "#162C66",
+                    "--type-options-descr-svg-path-stroke": "#F2F6FE",
+                    "--type-options-descr-color": "#fff",
+                    "--type-options-descr-font-weight": "500",
+                    "--type-options-descr-min-height": "88px",
+                    "--type-options-label-selected-descr-background": "#384B81"
+                }
+            }
+        ],
+        "background_color": "#051644",
+        "background_size": "cover",
+        "background_repeat": "no-repeat",
+        "background_position": "center",
+        "top_bar_top_app": "hide",
+        "top_bar_rating": "hide"
+    },
+    {
+        "id": "goal",
+        "content": [
+            { "type": "title", "content": "What is your primary goal?" },
+            {
+                "type": "options-multiple",
+                "options": [
+                    { "content": "Increase profit" },
+                    { "content": "Improve ROAS" },
+                    { "content": "Reduce CAC" },
+                    { "content": "Scale user acquisition" },
+                    { "content": "Improve payback period" },
+                    { "content": "Improve unit economics" },
+                    { "content": "Increase subscription share" }
+                ],
+                "css_variables": {
+                    "--type-options-descr-background": "#162C66",
+                    "--type-options-descr-color": "#FFFFFF",
+                    "--type-options-descr-font-weight": "500",
+                    "--type-options-descr-min-height": "88px",
+                    "--type-options-multiple-square-border": "2px solid #FFFFFF",
+                    "--type-options-multiple-square-width": "24px",
+                    "--type-options-multiple-square-height": "24px",
+                    "--type-options-label-selected-descr-background": "#162C66",
+                    "--type-options-multiple-label-selected-square-svg-path-stroke": "#1A2030"
+                }
+            },
+            {
+                "type": "button",
+                "content": "Continue",
+                "css_variables": {
+                    "--type-button-width": "343px",
+                    "--type-button-height": "64px",
+                    "--type-button-border-radius": "12px",
+                    "--type-button-background-color": "#DFE7FF",
+                    "--type-button-text-color": "#1A2030",
+                    "--type-button-font-size": "22px",
+                    "--type-button-font-weight": "600"
+                }
+            }
+        ],
+        "background_color": "#051644",
+        "top_bar_top_app": "hide",
+        "top_bar_rating": "hide"
+    },
+    {
+        "id": "conversion",
+        "content": [
+            { "type": "title", "content": "How important to you<br> are the conversion<br> rates of the funnel?" },
+            {
+                "type": "options-evaluation",
+                "options": [
+                    { "content": "1" }, { "content": "2" }, { "content": "3" }, { "content": "4" }, { "content": "5" }
+                ],
+                "text_left": "Not at all ←",
+                "text_right": "→ Completely",
+                "css_variables": {
+                    "--type-options-evaluation-value-color": "#fff",
+                    "--type-options-evaluation-count-num-background": "#1A2030",
+                    "--type-options-evaluation-count-selected-background": "#384B81",
+                    "--type-options-evaluation-count-num-width": "56px",
+                    "--type-options-evaluation-count-num-height": "56px"
+                }
+            }
+        ],
+        "background_color": " linear-gradient(to top, #0B2A7D, #0B2876, #1B2747)",
+        "top_bar_top_app": "hide",
+        "top_bar_rating": "hide"
+    },
+    {
+        "id": "selected",
+        "content": [
+            {
+                "type": "title",
+                "content": "You selected: ",
+                "_property_overrides": {
+                    "content": [
+                        { "value": "You selected: 1", "conditions": { "type": "AND", "rules": [ { "property": "conversion", "operator": "contains", "value": "1" } ] } },
+                        { "value": "You selected: 2", "conditions": { "type": "AND", "rules": [ { "property": "conversion", "operator": "contains", "value": "2" } ] } },
+                        { "value": "You selected: 3", "conditions": { "type": "AND", "rules": [ { "property": "conversion", "operator": "contains", "value": "3" } ] } },
+                        { "value": "You selected: 4", "conditions": { "type": "AND", "rules": [ { "property": "conversion", "operator": "contains", "value": "4" } ] } },
+                        { "value": "You selected: 5", "conditions": { "type": "AND", "rules": [ { "property": "conversion", "operator": "contains", "value": "5" } ] } }
+                    ]
+                }
+            },
+            { "type": "paragraph", "content": "Yes, we support variables. You can also<br> use JS write custom function. For<br> instance, tomorrow will be", "css_variables": { "--type-paragraph-color": "#fff" } },
+            {
+                "type": "title",
+                "content": "function(answers) {const date = new Date(); date.setDate(date.getDate() + 1); const options = { day: 'numeric', month: 'long'} return date.toLocaleString('en-US', options) }",
+                "css_variables": {
+                    "--type-title-font-size": "32px",
+                    "--type-title-text-color": "#80A3FF",
+                    "--type-title-font-weight": "600",
+                    "--type-title-line-height": "120%"
+                }
+            },
+            { "type": "button", "content": "Continue" }
+        ],
+        "background_color": " linear-gradient(to top, #0B2A7D, #0B2876, #1B2747)",
+        "top_bar_top_app": "hide",
+        "top_bar_rating": "hide"
+    },
+    {
+        "id": "reviews",
+        "content": [
+            { "type": "title", "content": "Simply add user reviews" },
+            {
+                "type": "review",
+                "title": "App is cool",
+                "content": "Very helpful overall. The user<br> experience is great, everything feels <br>smooth and intuitive.",
+                "name": "King George",
+                "star_rating": "5",
+                "css_variables": {
+                    "--type-review-title-color": "#fff",
+                    "--type-review-title-font-size": "18px",
+                    "--type-review-title-font-weight": "600",
+                    "--type-review-background": "transparent",
+                    "--type-review-content-font-size": "16px",
+                    "--type-review-content-color": "#fff",
+                    "--type-review-name-font-weight": "700",
+                    "--type-review-name-color": "#fff"
+                }
+            },
+            { "type": "button", "content": "Continue" }
+        ],
+        "background_color": "#051644",
+        "top_bar_top_app": "hide",
+        "top_bar_rating": "hide"
+    },
+    {
+        "id": "loaders",
+        "content": [
+            { "type": "title", "content": "We have some shiny loaders" },
+            {
+                "type": "progress-bars",
+                "options": [
+                    "Building a custom plan based on your answers",
+                    "Analyzing your needs and problems"
+                ],
+                "questions_popups": [
+                    { "title": "Do you want to add questions like this?", "options": ["No", "Yes"] },
+                    { "title": "Just another sample question. How are you?", "options": ["Good", "Great"] }
+                ],
+                "duration": 7000,
+                "popups_delay_time": "even",
+                "color_gradient": "#DFE7FF",
+                "on_progress_end": "next-screen"
+            },
+            {
+                "type": "customers-joined",
+                "title": "Customers joined today:",
+                "customers": [
+                    "starryni***@gmail.com",
+                    "pixelpion***@yahoo.com",
+                    "lunarwhi***@outlook.com",
+                    "crimsonqu***@icloud.com",
+                    "mysticwo***@gmail.com"
+                ],
+                "css_variables": {
+                    "--type-customers-joined-title-text-color": "#000",
+                    "--type-customers-joined-background": "#fff",
+                    "--type-customers-joined-margin": "155px 0px 0px 0px"
+                }
+            }
+        ],
+        "background_color": "#051644",
+        "progress_bar": "hide",
+        "top_bar_top_app": "hide",
+        "top_bar_rating": "hide"
+    },
+    {
+        "id": "email",
+        "content": [
+            { "type": "title", "content": "And please leave your email " },
+            {
+                "type": "email",
+                "required": "true",
+                "name": "email",
+                "placeholder": "@ Your email",
+                "css_variables": {
+                    "--type-input-form-input-background": "transparent",
+                    "--type-input-form-input-placeholder-color": "#CACACA",
+                    "--type-input-form-input-border": "1px solid #CFD4E2",
+                    "--type-input-form-input-padding": "17px 15px 17px 15px",
+                    "--type-input-form-input-color": "#fff"
+                }
+            },
+            { "type": "button", "content": "Continue" }
+        ],
+        "background_color": " linear-gradient(to top, #0B2A7D, #0B2876, #1B2747)",
+        "top_bar_top_app": "hide",
+        "top_bar_rating": "hide"
+    }
+]
