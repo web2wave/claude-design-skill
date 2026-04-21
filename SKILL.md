@@ -39,6 +39,7 @@ Load reference files only as needed. Do not paste them all into context.
 | API endpoints (create/update/publish) | `references/api.md` |
 | Uploading images / Lotties / backgrounds to the project | `references/api.md` → *POST /project-files/upload* + `scripts/upload.py` |
 | MCP setup | `references/mcp.md` |
+| Designing the quiz visually in Claude Design before building JSON | `references/claude-design-workflow.md` |
 | A working quiz to anchor on | `examples/web2wave-demo.json` |
 
 **Rule of thumb:** `blocks/index.md` + `quiz-schema.md` + `conversion-playbook.md` are the minimum for most authoring. Everything else is on-demand.

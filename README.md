@@ -12,6 +12,7 @@ A Claude Skill + Plugin for authoring [web2wave](https://web2wave.com) quizzes a
 | `references/quiz-schema.md` | Top-level JSON shape (screens, blocks, conditions) |
 | `references/js-recipes/` | `window.w2w` API, conditional logic, countdown/popup/etc. recipes |
 | `references/conversion-playbook.md` | Design rules that convert |
+| `references/claude-design-workflow.md` | Two-stage workflow: mock up in Claude Design, build JSON in Claude Code |
 | `references/api.md` + `references/mcp.md` | Import paths |
 | `examples/web2wave-demo.json` | Canonical working quiz (seed) |
 | `scripts/validate.py` | Pre-import JSON schema check |
@@ -166,6 +167,25 @@ python scripts/upload.py --path quiz/onboarding --json hero.png
 ```
 
 Uses `POST /project-files/upload`. 100 MB per file max.
+
+## Using with Claude Design
+
+Claude Design ([claude.ai/design](https://claude.ai/design)) is Anthropic's
+browser-based visual tool. Plugins/skills can't be installed there, but Design
+can mock up quiz screens and hand off to Claude Code where this skill runs.
+
+The full workflow — paste-in design brief, per-screen prompts, handoff
+procedure, limitations — lives in
+[`references/claude-design-workflow.md`](references/claude-design-workflow.md).
+
+High level:
+
+1. Open claude.ai/design, paste the design brief from the workflow doc.
+2. Iterate on screens until the mockups look right.
+3. **Export → Handoff to Claude Code.**
+4. In the handed-off session say *"Build `screens.json` from these mockups
+   following the web2wave-quiz skill."*
+5. `scripts/import.py` pushes the result to web2wave.
 
 ## MCP (alternative to REST)
 
